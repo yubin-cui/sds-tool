@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+python "C:\Users\yubin.cui.ext\sds_search.py" "$@"
